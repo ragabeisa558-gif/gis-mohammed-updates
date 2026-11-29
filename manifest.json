@@ -1,21 +1,54 @@
 {
-  "schema_version": 1,
-  "app": "GIS Master",
-  "owner": "Mohammed Ragab",
-  "updated_at": "2026-11-29T05:10:00+02:00",
-  "repo": "https://github.com/ragabeisa558-gif/gis-mohammed-updates",
-  "raw_base": "https://raw.githubusercontent.com/ragabeisa558-gif/gis-mohammed-updates/main/",
-  "pages_base": "https://ragabeisa558-gif.github.io/gis-mohammed-updates/",
-  "guide": {
-    "title": "GEOSPATIAL MASTER V2",
-    "version": "2026-11-29-0505",
-    "language": "ar",
-    "pages": 130,
-    "sections": 20,
-    "domains": 10,
-    "ideas_in_catalogue": 550,
-    "file": "GEOSPATIAL-MASTER-V2-2026-11-27.pdf",
-    "pdf_raw_url": "https://raw.githubusercontent.com/ragabeisa558-gif/gis-mohammed-updates/main/GEOSPATIAL-MASTER-V2-2026-11-27.pdf",
-    "pdf_pages_url": "https://ragabeisa558-gif.github.io/gis-mohammed-updates/GEOSPATIAL-MASTER-V2-2026-11-27.pdf"
+ "schema_version": 1,
+ "app": "GIS Master",
+ "owner": "Mohammed Ragab",
+ "updated_at": "2026-11-30T01:40:00+02:00",
+ "repo": "https://github.com/ragabeisa558-gif/gis-mohammed-updates",
+ "raw_base": "https://raw.githubusercontent.com/ragabeisa558-gif/gis-mohammed-updates/main/",
+ "pages_base": "https://ragabeisa558-gif.github.io/gis-mohammed-updates/",
+ "guide": {
+  "part": 1,
+  "title": "GEOSPATIAL MASTER V2 — الملف الأول (الأجزاء 1-10 حتى الدفعة 9)",
+  "version": "2026-11-29-0505",
+  "language": "ar",
+  "pages": 130,
+  "sections": 20,
+  "domains": 10,
+  "ideas_in_catalogue": 550,
+  "file": "GEOSPATIAL-MASTER-V2-2026-11-27.pdf",
+  "pdf_raw_url": "https://raw.githubusercontent.com/ragabeisa558-gif/gis-mohammed-updates/main/GEOSPATIAL-MASTER-V2-2026-11-27.pdf",
+  "pdf_pages_url": "https://ragabeisa558-gif.github.io/gis-mohammed-updates/GEOSPATIAL-MASTER-V2-2026-11-27.pdf"
+ },
+ "guides": [
+  {
+   "part": 1,
+   "title": "GEOSPATIAL MASTER V2 — الملف الأول (الأجزاء 1-10 حتى الدفعة 9)",
+   "version": "2026-11-29-0505",
+   "language": "ar",
+   "pages": 130,
+   "sections": 20,
+   "domains": 10,
+   "ideas_in_catalogue": 550,
+   "status": "مكتمل حتى الدفعة 9",
+   "file": "GEOSPATIAL-MASTER-V2-2026-11-27.pdf",
+   "pdf_raw_url": "https://raw.githubusercontent.com/ragabeisa558-gif/gis-mohammed-updates/main/GEOSPATIAL-MASTER-V2-2026-11-27.pdf",
+   "pdf_pages_url": "https://ragabeisa558-gif.github.io/gis-mohammed-updates/GEOSPATIAL-MASTER-V2-2026-11-27.pdf"
+  },
+  {
+   "part": 2,
+   "title": "GEOSPATIAL MASTER V2 — الملف الثاني (تكملة الجزء 10 ثم الجزء 11)",
+   "version": "2026-11-30-0140",
+   "language": "ar",
+   "pages": 15,
+   "sections": 1,
+   "domains": 3,
+   "ideas_in_catalogue": 625,
+   "status": "قيد التنفيذ — حتى الدفعة 10 جزء (أ)",
+   "file": "GEOSPATIAL-MASTER-V2-PART2-2026-11-30-0140.pdf",
+   "pdf_raw_url": "https://raw.githubusercontent.com/ragabeisa558-gif/gis-mohammed-updates/main/GEOSPATIAL-MASTER-V2-PART2-2026-11-30-0140.pdf",
+   "pdf_pages_url": "https://ragabeisa558-gif.github.io/gis-mohammed-updates/GEOSPATIAL-MASTER-V2-PART2-2026-11-30-0140.pdf",
+   "claude_chat": "https://claude.ai/chat/e273748c-3d08-454c-9bee-9bce9064312c",
+   "claude_artifact": "https://claude.ai/artifact/JRiM1gvrHDYrqxunQmdjXj"
   }
+ ]
 }
